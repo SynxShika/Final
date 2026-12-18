@@ -1,0 +1,6 @@
+{
+    "name": "MGI.Medal.Editor",
+    "rootNamespace": "MGI.Medal.Editor",
+    "references": ["MGI.Medal"],
+    "includePlatforms": ["Editor"]
+}

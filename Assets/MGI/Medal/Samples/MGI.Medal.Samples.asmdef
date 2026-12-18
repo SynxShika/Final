@@ -1,0 +1,5 @@
+{
+    "name": "MGI.Medal.Samples",
+    "rootNamespace": "MGI.Medal.Samples",
+    "references": ["MGI.Medal"]
+}

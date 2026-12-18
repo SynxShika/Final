@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: fc313307535845b4aaebb766f656857f
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 420948
+  packageName: "Medal Auto-clipping Plug-in \u2013 Gameplay Clips & Screenshots"
+  packageVersion: 1.0.0
+  assetPath: Assets/MGI/Medal/Samples/MGI.Medal.Samples.asmdef
+  uploadId: 1029008
