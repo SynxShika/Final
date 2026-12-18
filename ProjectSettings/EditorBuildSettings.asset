@@ -6,9 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 0
-    path: 
-    guid: 00000000000000000000000000000000
-  - enabled: 1
     path: Assets/Game Tester API/Scenes/Game.unity
     guid: 528e64aef2142a044be9510ecb6f2691
   m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
